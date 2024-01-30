@@ -1,7 +1,5 @@
 <!-- markdownlint-disable MD041 -->
 
-[TOC]
-
 ## Purpose
 
 The `#hlink` function is used to create a styled hyperlink.
