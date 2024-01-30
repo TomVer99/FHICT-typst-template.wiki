@@ -1,5 +1,5 @@
-# [Home](./Home.md)
+# [Home]([./Home.md](https://github.com/TomVer99/FHICT-typst-template/wiki))
 
 ## Functions
 
-### [Overview](./Functions/Overview.md)
+### [Overview](https://github.com/TomVer99/FHICT-typst-template/wiki/Overview)
