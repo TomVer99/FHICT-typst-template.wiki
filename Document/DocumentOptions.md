@@ -39,3 +39,20 @@ authors: (
 
 The default value is `none`.
 
+### `version-history`
+
+The version history of the document. You can specify any number of versions, but specifying too many will cause the version history to flow over to the next page. You can also choose to not specify any versions, in which case the version history will not be included in the document.
+
+```typst
+version-history: (
+    (
+        version: "1.0",
+        date: "2023-11-04",
+        author: [Tom #sensitive("V.")],
+        changes: "Initial version",
+    ),
+),
+```
+
+The default value is `none`.
+
