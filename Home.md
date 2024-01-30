@@ -6,6 +6,7 @@ Welcome to the FHICT-typst-template wiki!
 
 - [Document options](https://github.com/TomVer99/FHICT-typst-template/wiki/DocumentOptions)
 - [Template specific functions](https://github.com/TomVer99/FHICT-typst-template/wiki/Overview)
+- [Packages](https://github.com/TomVer99/FHICT-typst-template/wiki/PackageList)
 
 ## Examples
 
