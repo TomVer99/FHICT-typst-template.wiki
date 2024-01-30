@@ -10,6 +10,8 @@ title: "Document title"
 
 The default value is `"Document Title"`.
 
+---
+
 ### `subtitle`
 
 The subtitle of the document. This is used on the cover page.
@@ -19,6 +21,8 @@ subtitle: "Document subtitle"
 ```
 
 The default value is `"Document Subtitle"`.
+
+---
 
 ### `authors`
 
@@ -39,6 +43,8 @@ authors: (
 
 The default value is `none`.
 
+---
+
 ### `version-history`
 
 The version history of the document. You can specify any number of versions, but specifying too many will cause the version history to flow over to the next page. You can also choose to not specify any versions, in which case the version history will not be included in the document.
@@ -55,6 +61,8 @@ version-history: (
 ```
 
 The default value is `none`.
+
+---
 
 ### `glossary-terms`
 
@@ -78,6 +86,8 @@ glossary-terms:(
 
 The default value is `none`.
 
+---
+
 ### `glossary-front`
 
 Specifies whether the glossary should be placed in the front of the document. If this is set to `false`, the glossary will be placed in the back of the document.
@@ -87,6 +97,8 @@ glossary-front: true
 ```
 
 The default value is `false`.
+
+---
 
 ### `bibliography-file`
 
@@ -100,6 +112,8 @@ Important: The bibliography file path is relative to the **Template** file, not 
 
 The default value is `none`.
 
+---
+
 ### `citation-style`
 
 The citation style of the document. This is used to generate the bibliography of the document.
@@ -109,6 +123,8 @@ citation-style: "ieee"
 ```
 
 The default value is `"ieee"`.
+
+---
 
 ### `disable-toc`
 
@@ -120,6 +136,8 @@ disable-toc: false
 
 The default value is `false`.
 
+---
+
 ### `disable-chapter-numbering`
 
 Specifies whether the headings will be numbered. If this is set to `true`, the headings **in the entire document** will not be numbered.
@@ -129,6 +147,8 @@ disable-chapter-numbering: false
 ```
 
 The default value is `false`.
+
+---
 
 ### `pre-toc`
 
@@ -147,6 +167,8 @@ pre-toc: [
 
 The default value is `none`.
 
+---
+
 ### `table-of-figures`
 
 Specifies whether the table of figures should be included in the document. If this is set to `true`, the table of figures will be included in the document.
@@ -156,6 +178,8 @@ table-of-figures: true
 ```
 
 The default value is `none` (setting it to `false` also disables it).
+
+---
 
 ### `table-of-listings`
 
@@ -167,6 +191,8 @@ table-of-listings: true
 
 The default value is `none` (setting it to `false` also disables it).
 
+---
+
 ### `watermark`
 
 The watermark of the document. This is used to generate the watermark of the document. If no watermark is specified, the watermark will not be included in the document.
@@ -176,6 +202,8 @@ watermark: "THIS IS A WATERMARK",
 ```
 
 The default value is `none`.
+
+---
 
 ### `censored`
 
