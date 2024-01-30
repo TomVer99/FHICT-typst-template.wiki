@@ -88,3 +88,15 @@ glossary-front: true
 
 The default value is `false`.
 
+### `bibliography-file`
+
+The bibliography file of the document. This is used to generate the bibliography of the document. If no bibliography file is specified, the bibliography will not be included in the document. If no sources are used in the document, the bibliography will not be included in the document.
+
+```typst
+bibliography-file: "my-sources.bib",
+```
+
+Important: The bibliography file path is relative to the **Template** file, not the document file you are using the template in.
+
+The default value is `none`.
+
