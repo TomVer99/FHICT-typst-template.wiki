@@ -15,3 +15,7 @@ The `fhict_table` function is used to create a styled table.
 ## [`text_box`](https://github.com/TomVer99/FHICT-typst-template/wiki/text_box)
 
 The `text_box` function is used to create a simple styled text box.
+
+## [`lined_box`](https://github.com/TomVer99/FHICT-typst-template/wiki/lined_box)
+
+The `lined_box` function is used to create a simple styled lined box.
