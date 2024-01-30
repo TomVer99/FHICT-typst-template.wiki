@@ -10,3 +10,13 @@ title: "Document title"
 
 The default value is `"Document Title"`.
 
+### `subtitle`
+
+The subtitle of the document. This is used on the cover page.
+
+```typst
+subtitle: "Document subtitle"
+```
+
+The default value is `"Document Subtitle"`.
+
