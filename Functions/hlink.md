@@ -2,7 +2,7 @@
 
 ## Purpose
 
-The `#hlink` function is used to create a styled hyperlink.
+The `hlink` function is used to create a styled hyperlink.
 
 ## Parameters
 
