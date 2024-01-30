@@ -147,3 +147,13 @@ pre-toc: [
 
 The default value is `none`.
 
+### `table-of-figures`
+
+Specifies whether the table of figures should be included in the document. If this is set to `true`, the table of figures will be included in the document.
+
+```typst
+table-of-figures: true
+```
+
+The default value is `none` (setting it to `false` also disables it).
+
