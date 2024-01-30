@@ -4,7 +4,7 @@ Welcome to the FHICT-typst-template wiki!
 
 ## Documentation
 
-- [Document options]()
+- [Document options](https://github.com/TomVer99/FHICT-typst-template/wiki/DocumentOptions)
 - [Template specific functions](https://github.com/TomVer99/FHICT-typst-template/wiki/Overview)
 
 ## Examples
