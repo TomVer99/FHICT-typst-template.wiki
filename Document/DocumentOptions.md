@@ -110,3 +110,13 @@ citation-style: "ieee"
 
 The default value is `"ieee"`.
 
+### `disable-toc`
+
+Specifies whether the table of contents should be disabled. If this is set to `true`, the table of contents will not be included in the document.
+
+```typst
+disable-toc: false
+```
+
+The default value is `false`.
+
