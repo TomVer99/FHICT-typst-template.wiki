@@ -157,3 +157,13 @@ table-of-figures: true
 
 The default value is `none` (setting it to `false` also disables it).
 
+### `table-of-listings`
+
+Specifies whether the table of listings should be included in the document. If this is set to `true`, the table of listings will be included in the document.
+
+```typst
+table-of-listings: true
+```
+
+The default value is `none` (setting it to `false` also disables it).
+
