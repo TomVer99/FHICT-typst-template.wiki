@@ -2,6 +2,8 @@
 
 # [Home](https://github.com/TomVer99/FHICT-typst-template/wiki)
 
+## [Document options](https://github.com/TomVer99/FHICT-typst-template/wiki/DocumentOptions)
+
 ## [Functions](https://github.com/TomVer99/FHICT-typst-template/wiki/Overview)
 
 - [hlink](https://github.com/TomVer99/FHICT-typst-template/wiki/hlink)
