@@ -56,3 +56,25 @@ version-history: (
 
 The default value is `none`.
 
+### `glossary-terms`
+
+The glossary terms of the document. You can specify any number of terms. The terms you specify will appear in the glossary of the document. These will be sorted alphabetically. Terms that are not used in the document will not appear in the glossary. If no terms are used in the document, or if no terms are specified, the glossary will not be included in the document.
+
+```typst
+glossary-terms:(
+    (
+        key: "fhict",
+        short: "FHICT",
+        long: "Fontys Hogeschool ICT",
+        desc: [Fontys University of Applied Sciences],
+    ),
+    (
+        key: "wip",
+        short: "W.I.P.",
+        long: "Work In Progress",
+    ),
+),
+```
+
+The default value is `none`.
+
