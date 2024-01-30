@@ -78,3 +78,13 @@ glossary-terms:(
 
 The default value is `none`.
 
+### `glossary-front`
+
+Specifies whether the glossary should be placed in the front of the document. If this is set to `false`, the glossary will be placed in the back of the document.
+
+```typst
+glossary-front: true
+```
+
+The default value is `false`.
+
