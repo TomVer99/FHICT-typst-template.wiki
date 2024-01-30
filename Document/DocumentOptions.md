@@ -100,3 +100,13 @@ Important: The bibliography file path is relative to the **Template** file, not 
 
 The default value is `none`.
 
+### `citation-style`
+
+The citation style of the document. This is used to generate the bibliography of the document.
+
+```typst
+citation-style: "ieee"
+```
+
+The default value is `"ieee"`.
+
