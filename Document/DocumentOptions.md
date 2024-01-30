@@ -130,3 +130,20 @@ disable-chapter-numbering: false
 
 The default value is `false`.
 
+### `pre-toc`
+
+The pre-toc of the document. Here you can put any content you want to appear before the table of contents. This is useful if you want to use an abstract or a preface.
+
+```typst
+pre-toc: [
+    = Summary
+    This document will show all the features of the FHICT Template.
+
+    In this `pre-toc` section you can do anything you want, but it will not be shown in the Table of Contents.
+
+    = Im a Heading that comes before the Table of Contents
+],
+```
+
+The default value is `none`.
+
