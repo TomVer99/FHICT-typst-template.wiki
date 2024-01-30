@@ -177,3 +177,12 @@ watermark: "THIS IS A WATERMARK",
 
 The default value is `none`.
 
+### `censored`
+
+Specifies whether the censor option should be enabled. If this is set to `1`, the censor option will be enabled.
+
+```typst
+censored: 1
+```
+
+The default value is `0`.
