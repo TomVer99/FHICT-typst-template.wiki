@@ -167,3 +167,13 @@ table-of-listings: true
 
 The default value is `none` (setting it to `false` also disables it).
 
+### `watermark`
+
+The watermark of the document. This is used to generate the watermark of the document. If no watermark is specified, the watermark will not be included in the document.
+
+```typst
+watermark: "THIS IS A WATERMARK",
+```
+
+The default value is `none`.
+
