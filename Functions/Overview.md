@@ -11,3 +11,7 @@ The `sensitive` function is used to be able to hide sensitive information in gen
 ## [`fhict_table`](https://github.com/TomVer99/FHICT-typst-template/wiki/fhict_table)
 
 The `fhict_table` function is used to create a styled table.
+
+## [`text_box`](https://github.com/TomVer99/FHICT-typst-template/wiki/text_box)
+
+The `text_box` function is used to create a simple styled text box.

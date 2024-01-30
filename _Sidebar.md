@@ -8,3 +8,4 @@
 - ### [hlink](https://github.com/TomVer99/FHICT-typst-template/wiki/hlink)
 - ### [sensitive](https://github.com/TomVer99/FHICT-typst-template/wiki/sensitive)
 - ### [fhict_table](https://github.com/TomVer99/FHICT-typst-template/wiki/fhict_table)
+- ### [text_box](https://github.com/TomVer99/FHICT-typst-template/wiki/text_box)
