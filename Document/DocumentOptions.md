@@ -120,3 +120,13 @@ disable-toc: false
 
 The default value is `false`.
 
+### `disable-chapter-numbering`
+
+Specifies whether the headings will be numbered. If this is set to `true`, the headings **in the entire document** will not be numbered.
+
+```typst
+disable-chapter-numbering: false
+```
+
+The default value is `false`.
+
