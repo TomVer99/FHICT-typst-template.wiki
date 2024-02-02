@@ -24,6 +24,18 @@ The default value is `"Document Subtitle"`.
 
 ---
 
+### `subtitle-lines`
+
+The amount of lines the subtitle should take up. This is used on the cover page. If the subtitle is too long, it will be split over multiple lines. The layout on the cover page will not automatically adjust to this, so you will have to adjust the layout yourself if you want the layout to look good.
+
+```typst
+subtitle-lines: 2
+```
+
+The default value is `1`.
+
+---
+
 ### `authors`
 
 The authors of the document. This is used in the metadata of the document and on the cover page. You can specify multiple authors, but specifying too many will cause the cover page to look bad. You can also choose to not specify any authors, in which case the metadata and cover page will not contain any author information.
