@@ -44,10 +44,25 @@ Each author can have a name and an email address. The name is required, but the 
 
 If you want you can mark any part of the name as sensitive. If the censor option is enabled, the sensitive parts will be censored in the generated document. If you choose to censor part of the author name, you will need to specify the name as `content` in a specific way. You can not do this for the `email` field.
 
+If you want to use have the name of type `content` (in order to censor part of the name for example), you will need to specify the name as follows:
+
+`name: (content: [` The name that will appear in doc (use the `sensitive` function here) `], string: "` The name that will appear in the metadata (do not use the `sensitive` function here) `")`
+
 ```typst
 authors: (
 (
-    name: [Tom #sensitive("V.")],
+    name: (content: [Tom #sensitive("V.")], string: "Tom V."),
+    email: "Some email",
+),
+),
+```
+
+Or a more simple example (cant be censored) would be:
+
+```typst
+authors: (
+(
+    name: "Tom V.",
     email: "Some email",
 ),
 ),
