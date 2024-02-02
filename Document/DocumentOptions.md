@@ -42,16 +42,20 @@ The authors of the document. This is used in the metadata of the document and on
 
 Each author can have a name and an email address. The name is required, but the email address is optional. The email address wil not be put in the metadata of the document, but it will be put on the cover page.
 
-If you want you can mark any part of the name or email address as sensitive. If the censor option is enabled, the sensitive parts will be censored in the generated document.
+If you want you can mark any part of the name as sensitive. If the censor option is enabled, the sensitive parts will be censored in the generated document. If you choose to censor part of the author name, you will need to specify the name as `content` in a specific way. You can not do this for the `email` field.
 
 ```typst
 authors: (
 (
     name: [Tom #sensitive("V.")],
-    email: [#sensitive("some.email@address")],
+    email: "Some email",
 ),
 ),
 ```
+
+Take note that if the `name` field is of type content `[xxx]` and the censor option is enabled, the entire name will be left out of the metadata even if no call is made to the `sensitive` function.
+
+The email will never be included in the metadata.
 
 The default value is `none`.
 
