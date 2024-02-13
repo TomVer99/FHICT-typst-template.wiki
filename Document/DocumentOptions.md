@@ -40,11 +40,11 @@ The default value is `1`.
 
 The authors of the document. This is used in the metadata of the document and on the cover page. You can specify multiple authors, but specifying too many will cause the cover page to look bad. You can also choose to not specify any authors, in which case the metadata and cover page will not contain any author information.
 
-Each author can have a name and an email address. The name is required, but the email address is optional. The email address wil not be put in the metadata of the document, but it will be put on the cover page.
+Each author can have a name and an email address. The name is required, but the email address is optional. The email address will not be put in the metadata of the document, but it will be put on the cover page.
 
-If you want you can mark any part of the name as sensitive. If the censor option is enabled, the sensitive parts will be censored in the generated document. If you choose to censor part of the author name, you will need to specify the name as `content` in a specific way. You can not do this for the `email` field.
+If you want you can mark any part of the name as sensitive. If the censor option is enabled, the sensitive parts will be censored in the generated document. If you choose to censor part of the author's name, you will need to specify the name as `content` in a specific way. You can not do this for the `email` field.
 
-If you want to use have the name of type `content` (in order to censor part of the name for example), you will need to specify the name as follows:
+If you want to use the name of type `content` (in order to censor part of the name for example), you will need to specify the name as follows:
 
 `name: (content: [` The name that will appear in doc (use the `sensitive` function here) `], string: "` The name that will appear in the metadata (do not use the `sensitive` function here) `")`
 
