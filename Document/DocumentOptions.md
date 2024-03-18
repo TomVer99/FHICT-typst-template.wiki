@@ -200,6 +200,21 @@ The default value is `none`.
 
 ---
 
+### `appendix`
+
+The appendix of the document. Here you can put any content you want to appear in the appendix. The heading numbering in the appendix is different from the rest of the document (A.A). The appendix will be placed at the end of the document, after the bibliography and glossary. Only level 1 headings in the appendix will show up in the table of contents.
+
+```typst
+appendix: [
+    = Appendix
+    Some content that will appear in the appendix.
+],
+```
+
+The default value is `none`.
+
+---
+
 ### `table-of-figures`
 
 Specifies whether the table of figures should be included in the document. If this is set to `true`, the table of figures will be included in the document.
