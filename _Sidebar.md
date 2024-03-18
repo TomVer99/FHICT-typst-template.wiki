@@ -13,3 +13,5 @@
 - [lined_box](https://github.com/TomVer99/FHICT-typst-template/wiki/lined_box)
 
 ## [Packages](https://github.com/TomVer99/FHICT-typst-template/wiki/PackageList)
+
+## [Terms usage](https://github.com/TomVer99/FHICT-typst-template/wiki/glassarium)
