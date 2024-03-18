@@ -14,4 +14,4 @@
 
 ## [Packages](https://github.com/TomVer99/FHICT-typst-template/wiki/PackageList)
 
-## [Terms usage](https://github.com/TomVer99/FHICT-typst-template/wiki/glassarium)
+## [Terms usage](https://github.com/TomVer99/FHICT-typst-template/wiki/glossarium)
