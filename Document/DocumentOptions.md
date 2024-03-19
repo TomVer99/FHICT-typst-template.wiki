@@ -157,6 +157,18 @@ The default value is `"ieee"`.
 
 ---
 
+### `toc-depth`
+
+The depth of the table of contents. This is used to generate the table of contents of the document. The depth specifies how many levels of headings will be included in the table of contents.
+
+```typst
+toc-depth: 3
+```
+
+The default value is `3`.
+
+---
+
 ### `disable-toc`
 
 Specifies whether the table of contents should be disabled. If this is set to `true`, the table of contents will not be included in the document.
